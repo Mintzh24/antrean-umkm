@@ -1,0 +1,899 @@
+/* =====================================================
+   ROOT (Pembaruan Tema Warna Biru Premium)
+===================================================== */
+
+:root{
+  --primary:#1e5bff;
+  --primary-dark:#1241bd;
+  --dark:#0b1220;
+  --text:#1f2a44;
+  --muted:#5b6b86;
+  --bg:#f3f7ff;
+  --white:#ffffff;
+  --text2:#5b6b86;
+  --green:var(--primary);
+  --border:#dbe6ff;
+  --shadow-sm:0 8px 24px rgba(30,91,255,.06);
+  --shadow-md:0 16px 36px rgba(30,91,255,.10);
+  --shadow-lg:0 24px 60px rgba(30,91,255,.14);
+}
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background:
+    radial-gradient(circle at top left, #dbeafe 0%, transparent 30%),
+    radial-gradient(circle at top right, #cbdfff 0%, transparent 35%),
+    linear-gradient(to bottom,#f8fbff,#f0f5ff);
+  color:var(--text);
+  overflow-x:hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container{
+  width:92%;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.navbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:32px 0;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  text-decoration:none;
+}
+
+.logo img{
+  width:52px;
+  height:52px;
+  border-radius:16px;
+  object-fit:cover;
+  background:white;
+  padding:4px;
+  box-shadow:var(--shadow-sm);
+}
+
+.logo h2{
+  font-size:22px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color:var(--dark);
+}
+
+.nav-menu{
+  display:flex;
+  gap:36px;
+}
+
+.nav-menu a{
+  text-decoration:none;
+  color:var(--muted);
+  font-weight:600;
+  font-size: 15px;
+  transition:.3s;
+}
+
+.nav-menu a:hover{
+  color:var(--primary);
+}
+
+.nav-btn{
+  background:linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+  );
+  color:white;
+  text-decoration:none;
+  padding:14px 26px;
+  border-radius:14px;
+  font-weight:700;
+  font-size: 15px;
+  box-shadow: 0 10px 24px rgba(30,91,255,.2);
+  transition:.3s;
+}
+
+.nav-btn:hover{
+  transform:translateY(-2px);
+  box-shadow: 0 12px 28px rgba(30,91,255,.3);
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+  min-height:80vh;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:60px;
+  padding:40px 0 80px;
+}
+
+.hero-badge{
+  display:inline-flex;
+  align-items:center;
+  background:rgba(30, 91, 255, 0.06);
+  border:1px solid rgba(30, 91, 255, 0.15);
+  padding:10px 18px;
+  border-radius:999px;
+  margin-bottom:28px;
+  color:var(--primary);
+  font-size:14px;
+  font-weight:700;
+}
+
+.hero h1{
+  font-size:64px;
+  line-height:1.1;
+  letter-spacing:-2.5px;
+  margin-bottom:28px;
+  color:var(--dark);
+  font-weight: 800;
+}
+
+.hero h1 span{
+  color:var(--primary);
+}
+
+.hero p{
+  font-size:18px;
+  line-height:1.8;
+  color:var(--muted);
+  max-width:580px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:18px;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-secondary{
+  text-decoration:none;
+  padding:18px 32px;
+  border-radius:16px;
+  font-weight:700;
+  font-size: 16px;
+  transition:.3s;
+}
+
+.btn-primary{
+  background:linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+  );
+  color:white;
+  box-shadow: 0 12px 28px rgba(30,91,255,.2);
+}
+
+.btn-primary:hover{
+  transform:translateY(-3px);
+  box-shadow: 0 16px 32px rgba(30,91,255,.3);
+}
+
+.btn-secondary{
+  background:white;
+  color:var(--dark);
+  border:1px solid var(--border);
+}
+
+.btn-secondary:hover{
+  transform:translateY(-3px);
+  box-shadow:var(--shadow-sm);
+  background: #fafbff;
+}
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.stats{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-top:55px;
+}
+
+.stat-card{
+  background:rgba(255,255,255,.75);
+  border:1px solid rgba(255,255,255,.8);
+  backdrop-filter:blur(10px);
+  padding:24px 30px;
+  border-radius:22px;
+  min-width:180px;
+  box-shadow:var(--shadow-sm);
+  transition:.3s;
+}
+
+.stat-card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-md);
+}
+
+.stat-card h2{
+  color:var(--primary);
+  font-size:32px;
+  font-weight: 800;
+  margin-bottom:6px;
+}
+
+.stat-card p{
+  color:var(--muted);
+  font-size:14px;
+  font-weight: 500;
+}
+
+/* =====================================================
+   HERO IMAGE (Frame Biasa Sederhana)
+===================================================== */
+
+.hero-right{
+  position:relative;
+  display:flex;
+  justify-content:center;
+}
+
+.glow{
+  position:absolute;
+  width:420px;
+  height:420px;
+  background:rgba(30, 91, 255, 0.12);
+  filter:blur(90px);
+  z-index:-1;
+}
+
+.phone-frame{
+  width:100%;
+  max-width:340px; 
+  background: white; /* Latar belakang frame putih bersih */
+  border: 1px solid var(--border); /* Bingkai tipis standar */
+  border-radius: 12px; /* Sudut sedikit tumpul standar kartu */
+  padding: 10px; /* Jarak antara bingkai dan gambar */
+  box-shadow:var(--shadow-sm); /* Bayangan tipis */
+  /* Remove aspect-ratio, let content determine height */
+}
+
+.phone-frame img{
+  width:100%;
+  height:auto; /* Biarkan tinggi menyesuaikan agar gambar utuh */
+  border-radius:8px; /* Sudut gambar sedikit tumpul */
+  display:block;
+  object-fit: contain; /* CRUCIAL: Memastikan SELURUH gambar terlihat tanpa terpotong */
+}
+
+/* =====================================================
+   SECTION GENERAL
+===================================================== */
+
+section{
+  margin-top:120px;
+}
+
+.section-header{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.section-header span{
+  color:var(--primary);
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+
+.section-header h2{
+  margin-top:14px;
+  font-size:44px;
+  font-weight: 800;
+  letter-spacing:-1.5px;
+  color: var(--dark);
+}
+
+.section-header p{
+  max-width:620px;
+  margin:auto;
+  margin-top:16px;
+  color:var(--muted);
+  line-height:1.7;
+  font-size:17px;
+}
+
+/* =====================================================
+   FEATURES
+==================================================== */
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+
+.feature-card{
+  background:white;
+  border:1px solid rgba(30,91,255,.08);
+  border-radius:28px;
+  padding:36px;
+  box-shadow:var(--shadow-sm);
+  transition:.35s;
+}
+
+.feature-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md);
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: rgba(30,91,255,.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px; 
+  margin-bottom: 24px;
+}
+
+.feature-card h3{
+  font-size:22px;
+  font-weight: 700;
+  margin-bottom:14px;
+  color: var(--dark);
+}
+
+.feature-card p{
+  color:var(--muted);
+  line-height:1.7;
+  font-size: 15px;
+}
+
+/* =====================================================
+   MOCKUP (Gaya Bingkai Kartu Gambar Biasa)
+===================================================== */
+
+.mockup-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.mockup-grid{
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 30px;
+  padding: 20px 10px 40px;
+  scrollbar-width: auto;
+}
+
+.mockup-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.mockup-grid::-webkit-scrollbar-track {
+  background: rgba(30, 91, 255, 0.05);
+  border-radius: 10px;
+}
+.mockup-grid::-webkit-scrollbar-thumb {
+  background: rgba(30, 91, 255, 0.2);
+  border-radius: 10px;
+}
+.mockup-grid::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+.mockup-card{
+  flex: 0 0 calc(25% - 23px);
+  min-width: 270px;
+  scroll-snap-align: start;
+  background: white; /* Kartu dasar putih */
+  border: 1px solid var(--border); /* Bingkai tipis kartu */
+  border-radius: 20px; /* Sudut tumpul kartu */
+  padding: 20px; /* Jarak internal kartu */
+  box-shadow: var(--shadow-sm);
+  transition: .35s;
+}
+
+.mockup-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+/* (UBAH TOTAL: Menjadi Bingkai Sederhana) */
+.phone-case {
+  background: transparent; /* Hilangkan background gelap HP */
+  border: none; /* Hilangkan border tebal HP */
+  border-radius: 0; /* Hilangkan radius besar HP */
+  position: relative;
+  overflow: hidden;
+  box-shadow: none; /* Hilangkan bayangan berat HP */
+  width: 100%;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* aspect-ratio dihilangkan agar tinggi menyesuaikan gambar utuh */
+}
+
+/* Hilangkan Poni (Notch) HP */
+.phone-case::before {
+  display: none; 
+}
+
+.phone-case img{
+  width:100%;
+  height: auto; /* Biarkan tinggi menyesuaikan agar gambar utuh */
+  display: block;
+  object-fit: contain; /* CRUCIAL: Memastikan SELURUH gambar terlihat utuh */
+  border-radius: 8px; /* Tambahkan sedikit radius pada gambar agar rapi */
+  border: 1px solid #eee; /* Beri garis tepi sangat tipis pada gambar */
+}
+
+.mockup-content{
+  padding: 5px 0;
+  text-align: center;
+}
+
+.mockup-content h3{
+  margin-bottom:8px;
+  font-size:18px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.mockup-content p{
+  color:var(--muted);
+  line-height:1.6;
+  font-size:14px;
+}
+
+/* =====================================================
+   ABOUT & PRIVACY COMPONENT
+===================================================== */
+
+.about-app,
+.privacy-section{
+  margin-top:60px;
+  background:white;
+  border:1px solid rgba(30,91,255,.08);
+  border-radius:28px;
+  padding:40px;
+  box-shadow:var(--shadow-sm);
+}
+
+.about-section{
+  max-width:100%;
+}
+
+.section-title{
+  font-size:24px;
+  font-weight:700;
+  margin-bottom:18px;
+  color:var(--dark);
+  letter-spacing: -0.5px;
+}
+
+.about-text{
+  font-size:16px;
+  color:var(--muted);
+  line-height:1.8;
+  margin-bottom:16px;
+}
+
+.about-text b{
+  color:var(--dark);
+}
+
+.read-more{
+  color:var(--primary);
+  cursor:pointer;
+  font-size:15px;
+  font-weight: 600;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+.read-more:hover{
+  color: var(--primary-dark);
+}
+
+.divider{
+  border:none;
+  border-top:1px solid var(--border);
+  margin:24px 0;
+  display: none; 
+}
+
+/* =====================================================
+   POPUP GLOBAL
+===================================================== */
+
+.about-popup{
+  position:fixed;
+  inset:0;
+  background:rgba(11, 18, 32, 0.4);
+  backdrop-filter:blur(8px);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  z-index:9999;
+}
+
+.about-popup.active{
+  display:flex;
+}
+
+.about-popup-box{
+  width:100%;
+  max-width:580px;
+  background:white;
+  border-radius:30px;
+  padding:40px;
+  position:relative;
+  animation:popupShow .3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-shadow:0 30px 70px rgba(11, 18, 32, 0.15);
+}
+
+.about-popup-box h2{
+  font-size:28px;
+  font-weight: 800;
+  margin-bottom:20px;
+  color: var(--dark);
+  letter-spacing: -0.5px;
+}
+
+.about-popup-box p{
+  color:var(--muted);
+  line-height:1.8;
+  font-size: 16px;
+  margin-bottom:18px;
+}
+
+.about-popup-box ul{
+  padding-left:22px;
+}
+
+.about-popup-box li{
+  color:var(--muted);
+  margin-bottom:12px;
+  line-height:1.7;
+  font-size: 15px;
+}
+
+.close-about-popup{
+  position:absolute;
+  top:20px;
+  right:24px;
+  font-size:30px;
+  cursor:pointer;
+  color:#94a3b8;
+  transition:.2s;
+}
+
+.close-about-popup:hover{
+  color:var(--dark);
+}
+
+@keyframes popupShow{
+  from{
+    opacity:0;
+    transform:translateY(20px) scale(.97);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0) scale(1);
+  }
+}
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.cta{
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-dark)
+  );
+  color:white;
+  border-radius:36px;
+  padding:80px 40px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  box-shadow: 0 20px 48px rgba(30,91,255,.2);
+}
+
+.cta h2{
+  font-size:46px;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom:18px;
+}
+
+.cta p{
+  max-width:640px;
+  margin:auto;
+  line-height:1.8;
+  font-size:18px;
+  opacity: 0.9;
+}
+
+.cta-btn{
+  display:inline-block;
+  margin-top:36px;
+  background:white;
+  color:var(--primary);
+  text-decoration:none;
+  padding:18px 36px;
+  border-radius:16px;
+  font-weight:700;
+  font-size: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+  transition:.3s;
+}
+
+.cta-btn:hover{
+  transform:translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.12);
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+  margin-top:100px;
+  padding:40px 0 50px;
+  border-top:1px solid var(--border);
+  text-align:center;
+  color:var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* =====================================================
+   RESPONSIVE (OPTIMASI PENUH MOBILE UI)
+===================================================== */
+
+@media (max-width: 768px) {
+  
+  section {
+    margin-top: 60px;
+  }
+
+  .navbar {
+    padding: 20px 0;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo img {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .logo h2 {
+    font-size: 18px;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .nav-btn {
+    padding: 10px 18px;
+    font-size: 13px;
+    border-radius: 10px;
+  }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+    padding: 10px 0 40px;
+  }
+
+  .hero-right {
+    order: -1;
+  }
+
+  .phone-frame {
+    max-width: 260px;
+    padding: 10px; /* Jarak bingkai dikecilkan di mobile */
+    border-radius: 16px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+
+  .hero p {
+    font-size: 15px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    text-align: center;
+    padding: 14px 24px;
+    font-size: 15px;
+    border-radius: 12px;
+  }
+
+  .stats {
+    justify-content: center;
+    gap: 12px;
+    margin-top: 40px;
+  }
+
+  .stat-card {
+    width: 100%;
+    min-width: unset;
+    text-align: center;
+    padding: 16px 20px;
+    border-radius: 16px;
+  }
+
+  .stat-card h2 {
+    font-size: 28px;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .section-header h2 {
+    font-size: 28px;
+    letter-spacing: -0.5px;
+  }
+
+  .section-header p {
+    font-size: 15px;
+    margin-top: 10px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .feature-card {
+    padding: 28px;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  .feature-icon {
+    margin: 0 auto 16px;
+    width: 56px;
+    height: 56px;
+    font-size: 22px;
+  }
+
+  .feature-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+  }
+
+  .mockup-grid {
+    gap: 20px;
+    padding-bottom: 20px;
+  }
+
+  .mockup-card {
+    flex: 0 0 280px;
+    padding: 15px; /* Padding kartu mobile dikecilkan */
+  }
+
+  /* Phone case di mobile disesuaikan */
+  .phone-case {
+    border: none; 
+    border-radius: 0;
+  }
+
+  .about-app,
+  .privacy-section {
+    padding: 28px 20px;
+    border-radius: 20px;
+    margin-top: 32px;
+  }
+
+  .section-title {
+    font-size: 18px;
+    margin-bottom: 12px;
+  }
+
+  .about-text {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  .about-popup-box {
+    padding: 28px 20px;
+    border-radius: 24px;
+  }
+
+  .about-popup-box h2 {
+    font-size: 22px;
+  }
+
+  .about-popup-box p, 
+  .about-popup-box li {
+    font-size: 14px;
+  }
+
+  .cta {
+    padding: 48px 20px;
+    border-radius: 24px;
+  }
+
+  .cta h2 {
+    font-size: 26px;
+    letter-spacing: -0.5px;
+  }
+
+  .cta p {
+    font-size: 15px;
+  }
+
+  .cta-btn {
+    margin-top: 24px;
+    padding: 14px 28px;
+    font-size: 15px;
+    width: 100%;
+  }
+
+  footer {
+    margin-top: 60px;
+    padding: 30px 0;
+    font-size: 13px;
+  }
+}

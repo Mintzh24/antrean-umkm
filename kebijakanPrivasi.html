@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Kebijakan Privasi - AntreUMKM</title>
+
+<style>
+
+/* =========================================
+   ROOT
+========================================= */
+
+:root{
+
+  --primary:#00b14f;
+  --primary-dark:#009245;
+
+  --dark:#0f172a;
+  --text:#1e293b;
+  --muted:#64748b;
+
+  --bg:#f5f9ff;
+  --white:#ffffff;
+
+  --border:#e2e8f0;
+
+  --shadow-sm:0 8px 20px rgba(15,23,42,.05);
+  --shadow-md:0 15px 35px rgba(15,23,42,.08);
+
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:Arial, Helvetica, sans-serif;
+
+  background:
+    radial-gradient(circle at top left,#dfffe9 0%,transparent 22%),
+    radial-gradient(circle at top right,#e7f3ff 0%,transparent 28%),
+    linear-gradient(to bottom,#f8fbff,#eef5fb);
+
+  color:var(--text);
+
+  overflow-x:hidden;
+
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container{
+  width:92%;
+  max-width:1150px;
+  margin:auto;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar{
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:28px 0;
+
+}
+
+.logo{
+
+  display:flex;
+  align-items:center;
+  gap:14px;
+
+  text-decoration:none;
+
+}
+
+.logo img{
+
+  width:54px;
+  height:54px;
+
+  object-fit:cover;
+
+  border-radius:18px;
+  background:white;
+
+  padding:6px;
+
+  box-shadow:var(--shadow-sm);
+
+}
+
+.logo h2{
+  color:var(--dark);
+  font-size:24px;
+}
+
+.back-btn{
+
+  text-decoration:none;
+
+  background:white;
+  color:var(--dark);
+
+  border:1px solid var(--border);
+
+  padding:14px 22px;
+
+  border-radius:16px;
+
+  font-weight:700;
+
+  transition:.3s;
+
+}
+
+.back-btn:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:var(--shadow-sm);
+
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+
+  text-align:center;
+
+  padding:70px 0 50px;
+
+}
+
+.hero-badge{
+
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+
+  background:white;
+
+  border:1px solid var(--border);
+
+  padding:12px 18px;
+
+  border-radius:999px;
+
+  box-shadow:var(--shadow-sm);
+
+  color:var(--primary);
+
+  font-weight:700;
+  font-size:14px;
+
+  margin-bottom:28px;
+
+}
+
+.hero h1{
+
+  font-size:64px;
+
+  line-height:1.05;
+
+  letter-spacing:-2px;
+
+  margin-bottom:24px;
+
+  color:var(--dark);
+
+}
+
+.hero p{
+
+  max-width:760px;
+  margin:auto;
+
+  color:var(--muted);
+
+  font-size:19px;
+  line-height:1.9;
+
+}
+
+/* =========================================
+   SINGLE POLICY SECTION
+========================================= */
+
+.policy-section{
+
+  background:rgba(255,255,255,.92);
+
+  backdrop-filter:blur(12px);
+
+  border:1px solid rgba(255,255,255,.7);
+
+  border-radius:38px;
+
+  padding:55px;
+
+  margin-bottom:90px;
+
+  box-shadow:var(--shadow-md);
+
+}
+
+.policy-block{
+  margin-bottom:50px;
+}
+
+.policy-block:last-child{
+  margin-bottom:0;
+}
+
+.policy-title{
+
+  display:flex;
+  align-items:center;
+  gap:18px;
+
+  margin-bottom:24px;
+
+}
+
+.policy-number{
+
+  width:58px;
+  height:58px;
+
+  border-radius:18px;
+
+  background:rgba(0,177,79,.12);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  color:var(--primary);
+
+  font-size:22px;
+  font-weight:800;
+
+  flex-shrink:0;
+
+}
+
+.policy-title h2{
+
+  font-size:34px;
+
+  color:var(--dark);
+
+  line-height:1.2;
+
+}
+
+.policy-block p{
+
+  color:var(--muted);
+
+  line-height:2;
+
+  font-size:16px;
+
+  margin-bottom:20px;
+
+}
+
+.policy-block ul{
+  padding-left:24px;
+}
+
+.policy-block li{
+
+  color:var(--muted);
+
+  line-height:2;
+
+  margin-bottom:10px;
+
+}
+
+.highlight-box{
+
+  margin-top:24px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(0,177,79,.08),
+      rgba(0,177,79,.04)
+    );
+
+  border:1px solid rgba(0,177,79,.12);
+
+  border-radius:24px;
+
+  padding:24px;
+
+}
+
+.highlight-box h4{
+
+  color:var(--primary);
+
+  margin-bottom:12px;
+
+  font-size:20px;
+
+}
+
+.highlight-box p{
+  margin-bottom:0;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-box{
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--primary),
+      var(--primary-dark)
+    );
+
+  color:white;
+
+  border-radius:36px;
+
+  padding:50px;
+
+  text-align:center;
+
+  margin-bottom:90px;
+
+  position:relative;
+  overflow:hidden;
+
+}
+
+.contact-box::before{
+
+  content:"";
+
+  position:absolute;
+
+  width:280px;
+  height:280px;
+
+  border-radius:50%;
+
+  background:rgba(255,255,255,.08);
+
+  top:-80px;
+  right:-80px;
+
+}
+
+.contact-box h2{
+
+  font-size:42px;
+
+  margin-bottom:18px;
+
+  position:relative;
+
+}
+
+.contact-box p{
+
+  max-width:700px;
+
+  margin:auto;
+
+  line-height:1.9;
+
+  opacity:.95;
+
+  position:relative;
+
+}
+
+.contact-info{
+
+  margin-top:34px;
+
+  display:flex;
+  justify-content:center;
+  gap:22px;
+  flex-wrap:wrap;
+
+  position:relative;
+
+}
+
+.contact-item{
+
+  background:rgba(255,255,255,.12);
+
+  border:1px solid rgba(255,255,255,.18);
+
+  backdrop-filter:blur(10px);
+
+  padding:16px 24px;
+
+  border-radius:18px;
+
+  font-weight:600;
+
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer{
+
+  padding:35px 0 45px;
+
+  border-top:1px solid rgba(0,0,0,.05);
+
+  text-align:center;
+
+  color:var(--muted);
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .hero{
+    padding-top:40px;
+  }
+
+  .hero h1{
+    font-size:42px;
+    line-height:1.15;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  .policy-section{
+
+    padding:30px 24px;
+
+    border-radius:28px;
+
+  }
+
+  .policy-title{
+
+    align-items:flex-start;
+
+    gap:14px;
+
+  }
+
+  .policy-title h2{
+
+    font-size:26px;
+
+  }
+
+  .policy-block{
+    margin-bottom:40px;
+  }
+
+  .contact-box{
+
+    padding:40px 24px;
+
+    border-radius:28px;
+
+  }
+
+  .contact-box h2{
+    font-size:30px;
+  }
+
+  .contact-info{
+    flex-direction:column;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+
+    <a href="index.html" class="logo">
+
+      <img src="image/logo.png" alt="">
+
+      <h2>AntreUMKM</h2>
+
+    </a>
+
+    <a href="index.html" class="back-btn">
+      ← Kembali ke Beranda
+    </a>
+
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-badge">
+      PRIVACY & DATA PROTECTION
+    </div>
+
+    <h1>
+      Kebijakan Privasi
+      AntreUMKM
+    </h1>
+
+    <p>
+      AntreUMKM berkomitmen menjaga keamanan,
+      kerahasiaan, dan perlindungan data seluruh pengguna.
+    </p>
+
+  </section>
+
+  <!-- SINGLE POLICY SECTION -->
+  <section class="policy-section">
+
+    <!-- 1 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          01
+        </div>
+
+        <h2>
+          Informasi yang Kami Kumpulkan
+        </h2>
+
+      </div>
+
+      <p>
+        AntreUMKM dapat mengumpulkan beberapa informasi
+        pengguna untuk mendukung layanan aplikasi
+        agar berjalan optimal dan realtime.
+      </p>
+
+      <ul>
+
+        <li>Nama lengkap pengguna</li>
+
+        <li>Nomor telepon dan email</li>
+
+        <li>Data perangkat dan sistem operasi</li>
+
+        <li>Riwayat penggunaan aplikasi</li>
+
+        <li>Informasi lokasi jika diizinkan pengguna</li>
+
+      </ul>
+
+    </div>
+
+    <!-- 2 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          02
+        </div>
+
+        <h2>
+          Penggunaan Informasi
+        </h2>
+
+      </div>
+
+      <p>
+        Data pengguna digunakan untuk meningkatkan
+        kualitas layanan aplikasi dan memberikan
+        pengalaman penggunaan yang lebih baik.
+      </p>
+
+      <ul>
+
+        <li>Mengelola sistem antrean digital realtime</li>
+
+        <li>Mengirim notifikasi antrean</li>
+
+        <li>Meningkatkan performa dan keamanan aplikasi</li>
+
+        <li>Menyediakan bantuan pengguna</li>
+
+        <li>Mencegah penyalahgunaan sistem</li>
+
+      </ul>
+
+      <div class="highlight-box">
+
+        <h4>
+          Keamanan Pengguna
+        </h4>
+
+        <p>
+          AntreUMKM tidak menjual maupun menyebarkan
+          data pribadi pengguna kepada pihak ketiga
+          tanpa izin resmi dari pengguna.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- 3 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          03
+        </div>
+
+        <h2>
+          Perlindungan Data
+        </h2>
+
+      </div>
+
+      <p>
+        Kami menerapkan sistem keamanan modern
+        untuk menjaga kerahasiaan data pengguna.
+      </p>
+
+      <ul>
+
+        <li>Enkripsi data pengguna</li>
+
+        <li>Sistem autentikasi login aman</li>
+
+        <li>Pemantauan aktivitas realtime</li>
+
+        <li>Pembatasan akses data internal</li>
+
+        <li>Pembaruan keamanan berkala</li>
+
+      </ul>
+
+    </div>
+
+    <!-- 4 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          04
+        </div>
+
+        <h2>
+          Hak Pengguna
+        </h2>
+
+      </div>
+
+      <p>
+        Setiap pengguna memiliki hak penuh atas
+        data pribadi yang dimiliki di dalam aplikasi.
+      </p>
+
+      <ul>
+
+        <li>Melihat data pribadi yang tersimpan</li>
+
+        <li>Memperbarui informasi akun</li>
+
+        <li>Meminta penghapusan data akun</li>
+
+        <li>Menolak penggunaan data tertentu</li>
+
+        <li>Menghubungi tim support terkait privasi</li>
+
+      </ul>
+
+    </div>
+
+    <!-- 5 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          05
+        </div>
+
+        <h2>
+          Cookies dan Teknologi Pelacakan
+        </h2>
+
+      </div>
+
+      <p>
+        AntreUMKM dapat menggunakan cookies atau
+        teknologi serupa untuk meningkatkan pengalaman pengguna.
+      </p>
+
+      <ul>
+
+        <li>Menyimpan preferensi pengguna</li>
+
+        <li>Meningkatkan kecepatan akses aplikasi</li>
+
+        <li>Menganalisis performa sistem</li>
+
+        <li>Menyesuaikan pengalaman pengguna</li>
+
+      </ul>
+
+    </div>
+
+    <!-- 6 -->
+    <div class="policy-block">
+
+      <div class="policy-title">
+
+        <div class="policy-number">
+          06
+        </div>
+
+        <h2>
+          Perubahan Kebijakan Privasi
+        </h2>
+
+      </div>
+
+      <p>
+        Kebijakan privasi dapat diperbarui sewaktu-waktu
+        sesuai perkembangan layanan dan teknologi aplikasi.
+      </p>
+
+      <div class="highlight-box">
+
+        <h4>
+          Tanggal Pembaruan
+        </h4>
+
+        <p>
+          Kebijakan privasi terakhir diperbarui pada Mei 2026.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-box">
+
+    <h2>
+      Hubungi Tim AntreUMKM
+    </h2>
+
+    <p>
+      Jika Anda memiliki pertanyaan terkait kebijakan privasi,
+      silakan hubungi tim support AntreUMKM.
+    </p>
+
+    <div class="contact-info">
+
+      <div class="contact-item">
+        📧 support@antreumkm.com
+      </div>
+
+      <div class="contact-item">
+        📱 +62 812-3456-7890
+      </div>
+
+      <div class="contact-item">
+        💬 Live Chat Support
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 AntreUMKM • Kebijakan Privasi & Perlindungan Data
+  </footer>
+
+</div>
+
+</body>
+</html>
